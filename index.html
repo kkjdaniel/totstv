@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Tots TV Soundboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="images/logo.svg" alt="Tots TV" class="logo">
+            <h1>Soundboard</h1>
+        </header>
+        
+        <div class="soundboard">
+            <button class="sound-btn" data-sound="audio/bricks.mp3" style="background-image: url('images/bricks.png')">
+                <span class="btn-label">Bricks</span>
+            </button>
+            
+            <button class="sound-btn" data-sound="audio/tiny.mp3" style="background-image: url('images/tiny.png')">
+                <span class="btn-label">Tiny</span>
+            </button>
+            
+            <button class="sound-btn" data-sound="audio/sweeping.mp3" style="background-image: url('images/sweeping.png')">
+                <span class="btn-label">Sweeping</span>
+            </button>
+            
+            <button class="sound-btn" data-sound="audio/washing.mp3" style="background-image: url('images/washing.png')">
+                <span class="btn-label">Washing</span>
+            </button>
+        </div>
+    </div>
+    
+    <footer class="disclaimer">
+        Fan-made project for fair use • All copyrights belong to Ragdoll Productions / CITV
+    </footer>
+    
+    <audio id="audioPlayer"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
