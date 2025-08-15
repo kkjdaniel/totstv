@@ -1,6 +1,8 @@
 <div align="center">
   <img src="images/logo.svg" alt="Tots TV Logo" width="400">
   
+  <br>
+  
   # Tots TV Soundboard 🎵
   
   A fun, interactive soundboard featuring sounds from the beloved children's TV show Tots TV.
@@ -13,11 +15,9 @@
   [![HTML5](https://img.shields.io/badge/HTML5-E34C26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
   [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
   [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+  
+  ### [🔊 Visit Soundboard](https://[your-username].github.io/totstv/)
 </div>
-
-## 🎮 Live Demo
-
-Visit the soundboard at: [GitHub Pages URL will be here]
 
 ## 🌟 Features
 
