@@ -28,9 +28,9 @@ body {
 }
 
 .container {
-    width: 100%;
+    width: calc(100% - 20px);
     max-width: 600px;
-    max-height: 100vh;
+    max-height: calc(100vh - 60px);
     background: linear-gradient(135deg, #FFE8CC 0%, #FFF5E6 50%, #FFEDDB 100%);
     border-radius: 30px;
     padding: 30px 20px;
@@ -42,6 +42,7 @@ body {
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
     position: relative;
+    margin: 10px;
 }
 
 header {
@@ -201,7 +202,8 @@ h1 {
 @media (max-width: 480px) {
     .container {
         padding: 20px 15px;
-        border-radius: 15px;
+        border-radius: 20px;
+        max-height: calc(100vh - 50px);
     }
     
     h1 {
@@ -248,16 +250,18 @@ h1 {
 
 .disclaimer {
     position: fixed;
-    bottom: 10px;
+    bottom: 5px;
     left: 50%;
     transform: translateX(-50%);
-    font-size: 10px;
-    color: rgba(51, 51, 51, 0.6);
+    font-size: 9px;
+    color: rgba(51, 51, 51, 0.5);
     text-align: center;
-    padding: 4px 10px;
-    background: rgba(255, 255, 255, 0.5);
-    border-radius: 10px;
-    backdrop-filter: blur(5px);
+    padding: 3px 8px;
+    background: rgba(255, 228, 161, 0.8);
+    border-radius: 8px;
+    backdrop-filter: blur(3px);
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.3px;
+    max-width: 90%;
+    z-index: 10;
 }
