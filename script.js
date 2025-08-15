@@ -6,11 +6,7 @@ document.addEventListener('DOMContentLoaded', function() {
     soundButtons.forEach(button => {
         button.addEventListener('click', function(e) {
             e.preventDefault();
-            playSound(this);
-        });
-        
-        button.addEventListener('touchstart', function(e) {
-            e.preventDefault();
+            e.stopPropagation();
             playSound(this);
         });
     });
@@ -46,7 +42,6 @@ document.addEventListener('DOMContentLoaded', function() {
             })
             .catch(error => {
                 console.error('Error playing sound:', error);
-                alert('Could not play sound. Please check if the sound file exists.');
             });
     }
     
