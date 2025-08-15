@@ -27,6 +27,14 @@ document.addEventListener('DOMContentLoaded', function() {
             currentlyPlaying.classList.remove('playing');
         }
         
+        const soundName = button.querySelector('.btn-label').textContent;
+        if (typeof gtag !== 'undefined') {
+            gtag('event', 'play_sound', {
+                'sound_name': soundName,
+                'sound_file': soundFile
+            });
+        }
+        
         audioPlayer.currentTime = 0;
         audioPlayer.src = soundFile;
         audioPlayer.play()
