@@ -16,7 +16,7 @@
   [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
   [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
   
-  ### [🔊 Visit Soundboard](https://[your-username].github.io/totstv/)
+  ### [🔊 Visit Soundboard](https://kkjdaniel.github.io/totstv/)
 </div>
 
 ## 🌟 Features
@@ -31,7 +31,7 @@
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/[your-username]/totstv.git
+git clone https://github.com/kkjdaniel/totstv.git
 cd totstv
 ```
 
